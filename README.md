@@ -205,3 +205,4 @@ For AWS deployment, refer to the deployment configuration and environment variab
 10. Expected Outcomes
 The project aims to provide a digital solution for student attendance management through centralized data storage, automated attendance calculations, interactive reporting and cloud-based application infrastructure.
 It demonstrates the practical use of cloud computing concepts, including Infrastructure as Code, cloud database integration, application hosting, access management and automated deployment.
+latex flowchart:- https://www.overleaf.com/project/6b28460225d180768b32467f/share#edef626c8ffb9f6cddaea9064e8b1a2f22e13afb28b306ba
